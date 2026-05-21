@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 7" refX="10" refY="3.5" markerWidth="9" markerHeight="7" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#94A3B8"/>
+    </marker>
+    <marker id="arr-a" viewBox="0 0 10 7" refX="10" refY="3.5" markerWidth="9" markerHeight="7" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#818CF8"/>
+    </marker>
+    <filter id="ds">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-opacity="0.15" flood-color="#7C3AED"/>
+    </filter>
+  </defs>
+
+  <!-- White background for dark-mode compatibility -->
+  <rect width="850" height="500" fill="white"/>
+
+  <!-- Title -->
+  <text x="425" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A" letter-spacing="-0.5">Restaurant Lead Pipeline</text>
+  <text x="425" y="55" text-anchor="middle" font-size="11" fill="#94A3B8">Scalekit AgentKit + Apify + LangGraph</text>
+
+  <!-- ===== PIPELINE FLOW ARROWS (solid, slate) ===== -->
+  <line x1="150" y1="130" x2="175" y2="130" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="305" y1="130" x2="330" y2="130" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="460" y1="148" x2="495" y2="253" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="655" y1="270" x2="685" y2="270" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ===== AGENT FLOW ARROWS (dashed, indigo) ===== -->
+  <line x1="150" y1="410" x2="175" y2="410" stroke="#818CF8" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-a)"/>
+  <line x1="305" y1="410" x2="330" y2="410" stroke="#818CF8" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-a)"/>
+  <line x1="460" y1="395" x2="495" y2="287" stroke="#818CF8" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-a)"/>
+
+  <!-- ===== ARROW LABELS ===== -->
+  <text x="450" y="197" text-anchor="end" font-size="9.5" fill="#64748B" font-style="italic"
+        stroke="white" stroke-width="3" paint-order="stroke fill">execute_tool()</text>
+  <text x="450" y="348" text-anchor="end" font-size="9.5" fill="#64748B" font-style="italic"
+        stroke="white" stroke-width="3" paint-order="stroke fill">get_tools()</text>
+  <text x="670" y="259" text-anchor="middle" font-size="9.5" fill="#64748B" font-style="italic">OAuth + API</text>
+
+  <!-- ===== COMPONENT BOXES ===== -->
+
+  <!-- Google Maps -->
+  <rect x="20" y="97.5" width="130" height="65" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="85" y="125" text-anchor="middle" font-size="13" font-weight="600" fill="#065F46">Google Maps</text>
+  <text x="85" y="143" text-anchor="middle" font-size="10" fill="#6B7280">Data Source</text>
+
+  <!-- Apify -->
+  <rect x="175" y="97.5" width="130" height="65" rx="10" fill="#CFFAFE" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="240" y="125" text-anchor="middle" font-size="13" font-weight="600" fill="#155E75">Apify</text>
+  <text x="240" y="143" text-anchor="middle" font-size="10" fill="#6B7280">Web Scraper</text>
+
+  <!-- Pipeline -->
+  <rect x="330" y="97.5" width="130" height="65" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="395" y="125" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Pipeline</text>
+  <text x="395" y="143" text-anchor="middle" font-size="10" fill="#6B7280">main.py</text>
+
+  <!-- Scalekit (prominent, larger, with shadow) -->
+  <g filter="url(#ds)">
+    <rect x="495" y="222.5" width="160" height="95" rx="14" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+    <text x="575" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#5B21B6">Scalekit</text>
+    <text x="575" y="277" text-anchor="middle" font-size="11" fill="#7C3AED" font-weight="500">AgentKit</text>
+    <text x="575" y="296" text-anchor="middle" font-size="9" fill="#8B5CF6">OAuth  ·  Tokens  ·  Tools</text>
+  </g>
+
+  <!-- HubSpot -->
+  <rect x="685" y="237.5" width="130" height="65" rx="10" fill="#FFF7ED" stroke="#F97316" stroke-width="1.5"/>
+  <text x="750" y="265" text-anchor="middle" font-size="13" font-weight="600" fill="#9A3412">HubSpot</text>
+  <text x="750" y="283" text-anchor="middle" font-size="10" fill="#6B7280">CRM</text>
+
+  <!-- User -->
+  <rect x="20" y="377.5" width="130" height="65" rx="10" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="85" y="405" text-anchor="middle" font-size="13" font-weight="600" fill="#1E40AF">User</text>
+  <text x="85" y="423" text-anchor="middle" font-size="10" fill="#6B7280">CLI Terminal</text>
+
+  <!-- Chat Agent -->
+  <rect x="175" y="377.5" width="130" height="65" rx="10" fill="#E0E7FF" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="240" y="405" text-anchor="middle" font-size="13" font-weight="600" fill="#3730A3">Chat Agent</text>
+  <text x="240" y="423" text-anchor="middle" font-size="10" fill="#6B7280">LangGraph ReAct</text>
+
+  <!-- LangChain -->
+  <rect x="330" y="377.5" width="130" height="65" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="395" y="405" text-anchor="middle" font-size="13" font-weight="600" fill="#065F46">LangChain</text>
+  <text x="395" y="423" text-anchor="middle" font-size="10" fill="#6B7280">~87 HubSpot Tools</text>
+
+  <!-- ===== LEGEND ===== -->
+  <line x1="30" y1="476" x2="58" y2="476" stroke="#94A3B8" stroke-width="2"/>
+  <text x="64" y="480" font-size="10" fill="#6B7280">Pipeline Flow (main.py)</text>
+  <line x1="240" y1="476" x2="268" y2="476" stroke="#818CF8" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="274" y="480" font-size="10" fill="#6B7280">Agent Flow (agent.py)</text>
+</svg>
