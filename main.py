@@ -21,7 +21,7 @@ from config import cfg
 # Clients — credentials and config come from config.py (validated at startup)
 # ---------------------------------------------------------------------------
 scalekit_client = ScalekitClient(
-    env_url=cfg.SCALEKIT_ENV_URL,
+    env_url=cfg.SCALEKIT_ENVIRONMENT_URL,
     client_id=cfg.SCALEKIT_CLIENT_ID,
     client_secret=cfg.SCALEKIT_CLIENT_SECRET,
 )

@@ -1,6 +1,6 @@
 # Restaurant Lead Pipeline
 
-Scrape restaurants from Google Maps, push them to HubSpot as leads, and chat with your CRM — all powered by **Scalekit AgentKit**.
+Scrape restaurants from Google Maps, push them to HubSpot as leads, and chat with your CRM — all powered by **Scalekit**.
 
 ## What It Does
 
@@ -17,7 +17,7 @@ Scrape restaurants from Google Maps, push them to HubSpot as leads, and chat wit
 - **Pipeline Flow** (solid arrows) — `main.py` scrapes Google Maps via Apify, then pushes companies and notes to HubSpot through Scalekit's `execute_tool()`.
 - **Agent Flow** (dashed arrows) — `agent.py` loads all ~87 HubSpot tools as LangChain-compatible tools via Scalekit's `get_tools()`, then uses a LangGraph ReAct agent to handle natural language queries.
 
-Both flows route through **Scalekit AgentKit** — the app never touches the HubSpot API directly.
+Both flows route through **Scalekit** — the app never touches the HubSpot API directly.
 
 ## How Scalekit Works
 
@@ -42,8 +42,8 @@ Scalekit sits between your app and HubSpot as a middleware layer:
 ### 1. Clone and install
 
 ```bash
-git clone <repo-url>
-cd apify-scalekit
+git clone https://github.com/scalekit-inc/scalekit-apify-example.git
+cd scalekit-apify-example
 uv sync
 ```
 
@@ -57,7 +57,7 @@ Edit `.env` and fill in your credentials:
 
 | Variable | Required | Default | Description |
 |---|---|---|---|
-| `SCALEKIT_ENV_URL` | Yes | — | Your Scalekit environment URL (e.g. `https://your-env.scalekit.com`) |
+| `SCALEKIT_ENVIRONMENT_URL` | Yes | — | Your Scalekit environment URL (e.g. `https://your-env.scalekit.com`) |
 | `SCALEKIT_CLIENT_ID` | Yes | — | API client ID from [Scalekit dashboard](https://docs.scalekit.com/agentkit/quickstart/) |
 | `SCALEKIT_CLIENT_SECRET` | Yes | — | API client secret from Scalekit dashboard |
 | `SCALEKIT_CONNECTION_NAME` | Yes | — | Connection name in AgentKit (e.g. `hubspot`) |
@@ -76,7 +76,7 @@ Edit `.env` and fill in your credentials:
 1. Create an account at [Scalekit](https://docs.scalekit.com/agentkit/quickstart/)
 2. Go to **AgentKit > Connections** and create a new HubSpot connection
 3. Note the connection name — it must match `SCALEKIT_CONNECTION_NAME` in your `.env`
-4. Copy your API credentials (`SCALEKIT_ENV_URL`, `SCALEKIT_CLIENT_ID`, `SCALEKIT_CLIENT_SECRET`) from the dashboard
+4. Copy your API credentials (`SCALEKIT_ENVIRONMENT_URL`, `SCALEKIT_CLIENT_ID`, `SCALEKIT_CLIENT_SECRET`) from the dashboard
 
 ### 4. Set up Apify
 
@@ -204,7 +204,7 @@ Agent: Here are the notes for Piccolo Forno:
 
 ## Links
 
-- [Scalekit AgentKit Quickstart](https://docs.scalekit.com/agentkit/quickstart/)
+- [Scalekit Quickstart](https://docs.scalekit.com/agentkit/quickstart/)
 - [Scalekit Connected Accounts](https://docs.scalekit.com/agentkit/connected-accounts/)
 - [Scalekit Tools](https://docs.scalekit.com/agentkit/tools/scalekit-optimized-tools/)
 - [Apify Console](https://console.apify.com)
