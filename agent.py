@@ -31,7 +31,7 @@ from config import cfg
 # Scalekit client — provides HubSpot tools as LangChain-compatible tools
 # ---------------------------------------------------------------------------
 scalekit_client = ScalekitClient(
-    env_url=cfg.SCALEKIT_ENV_URL,
+    env_url=cfg.SCALEKIT_ENVIRONMENT_URL,
     client_id=cfg.SCALEKIT_CLIENT_ID,
     client_secret=cfg.SCALEKIT_CLIENT_SECRET,
 )

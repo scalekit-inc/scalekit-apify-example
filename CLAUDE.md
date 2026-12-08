@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This is a **hackathon template** that demonstrates Scalekit AgentKit + Apify integration. It scrapes restaurants from Google Maps via Apify, pushes them to HubSpot as companies + notes via Scalekit, and provides a CLI chat agent with ~87 HubSpot tools.
+This is a **hackathon template** that demonstrates Scalekit + Apify integration. It scrapes restaurants from Google Maps via Apify, pushes them to HubSpot as companies + notes via Scalekit, and provides a CLI chat agent with ~87 HubSpot tools.
 
 **This project is used as a starter template by many people.** Keep it clean, well-commented, and easy to follow.
 
@@ -142,7 +142,7 @@ from config import cfg
 Required vars raise `EnvironmentError` with a clear message if missing. Optional vars have sensible defaults. See `.env.example` for the full list.
 
 ### Required Variables
-- `SCALEKIT_ENV_URL`, `SCALEKIT_CLIENT_ID`, `SCALEKIT_CLIENT_SECRET`
+- `SCALEKIT_ENVIRONMENT_URL`, `SCALEKIT_CLIENT_ID`, `SCALEKIT_CLIENT_SECRET`
 - `SCALEKIT_CONNECTION_NAME`, `SCALEKIT_USER_IDENTIFIER`
 - `APIFY_TOKEN`
 
@@ -155,7 +155,7 @@ Required vars raise `EnvironmentError` with a clear message if missing. Optional
 
 ## Documentation Links
 
-- **Scalekit AgentKit Quickstart:** https://docs.scalekit.com/agentkit/quickstart/
+- **Scalekit Quickstart:** https://docs.scalekit.com/agentkit/quickstart/
 - **Scalekit Connected Accounts:** https://docs.scalekit.com/agentkit/connected-accounts/
 - **Scalekit Tools Reference:** https://docs.scalekit.com/agentkit/tools/scalekit-optimized-tools/
 - **Apify Google Maps Scraper:** https://apify.com/compass/crawler-google-places

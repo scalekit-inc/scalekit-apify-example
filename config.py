@@ -32,7 +32,7 @@ def _optional(key: str, default: str) -> str:
 
 class Config:
     # --- Scalekit (required) ---
-    SCALEKIT_ENV_URL        = _require("SCALEKIT_ENV_URL")
+    SCALEKIT_ENVIRONMENT_URL = _require("SCALEKIT_ENVIRONMENT_URL")
     SCALEKIT_CLIENT_ID      = _require("SCALEKIT_CLIENT_ID")
     SCALEKIT_CLIENT_SECRET  = _require("SCALEKIT_CLIENT_SECRET")
     SCALEKIT_CONNECTION_NAME = _require("SCALEKIT_CONNECTION_NAME")
